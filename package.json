@@ -6,7 +6,7 @@
     "typescript": "5.9.3"
   },
   "scripts": {
-    "test": "tsc && node --test test.mjs"
+    "test": "tsc && node --test test.mjs presentation.test.mjs"
   },
   "main": "dist/index.js",
   "types": "dist/index.d.ts"
