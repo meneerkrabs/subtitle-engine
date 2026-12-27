@@ -1,0 +1,13 @@
+{
+  "name": "@meneerkrabs/subtitle-engine",
+  "version": "0.1.0",
+  "private": true,
+  "devDependencies": {
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "test": "tsc && node --test test.mjs"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts"
+}
